@@ -1,0 +1,20 @@
+{
+  "name": "json-toolkit",
+  "version": "1.0.2",
+  "description": "Read, search, validate, edit, format and convert JSON data from inline values or files. Small and large JSON files are supported with bounded-memory streaming for JSON operations, lossless number handling, exact paths, formatting-preserving edits and atomic writes.",
+  "author": "mcpbay",
+  "tags": ["json", "data"],
+  "contextType": "mcpbay-contexts-manager",
+  "deno": {
+    "permissions": {
+      "allowedPackages": ["npm:zod", "npm:saxes"],
+      "allowedExecutables": [],
+      "allowedEnvironments": [],
+      "allowedReadDirs": ["."],
+      "allowedWriteDirs": ["."],
+      "allowNetDomains": []
+    },
+    "extraArguments": [],
+    "timeout": 60000
+  }
+}

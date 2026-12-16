@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "check": "deno check tools/*.ts shared/*.ts",
+    "test": "deno test --allow-read --allow-write tests/"
+  },
+  "imports": {
+    "zod": "npm:zod@^4.3.6"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "code-search",
+  "version": "1.0.1",
+  "description": "Explore and search project files with compact, bounded output: project overview, file listing with glob filters, regex/literal text search grouped by file with line/column locations and cursor pagination, and line-range file slices. Skips common generated and vendored directories by default.",
+  "author": "mcpbay",
+  "tags": ["code", "search"],
+  "contextType": "mcpbay-contexts-manager",
+  "deno": {
+    "permissions": {
+      "allowedPackages": ["npm:zod"],
+      "allowedExecutables": [],
+      "allowedEnvironments": [],
+      "allowedReadDirs": ["."],
+      "allowedWriteDirs": [],
+      "allowNetDomains": []
+    },
+    "extraArguments": [],
+    "timeout": 30000
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "git-toolkit",
+  "version": "1.0.0",
+  "description": "Structured, bounded git operations for AI agents: status, parsed diff with hunks and stats, log, show, blame, and guarded staging/unstaging/commit with dryRun and expectedHead checks. Compact output with truncation metadata and clear error codes.",
+  "author": "mcpbay",
+  "tags": ["git"],
+  "contextType": "mcpbay-contexts-manager",
+  "deno": {
+    "permissions": {
+      "allowedPackages": ["npm:zod"],
+      "allowedExecutables": ["git"],
+      "allowedEnvironments": [],
+      "allowedReadDirs": ["."],
+      "allowedWriteDirs": ["."],
+      "allowNetDomains": []
+    },
+    "extraArguments": [],
+    "timeout": 30000
+  }
+}
