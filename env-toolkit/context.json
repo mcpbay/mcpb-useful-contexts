@@ -1,6 +1,6 @@
 {
   "name": "env-toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Inspect, read, compare, update and safely use .env files without exposing secret values to the session. Strict naming convention: keys containing SECRET are secret (never returned, only used via approved env_run or generated without showing), all other keys are readable. Append-only writes, exact comparisons, placeholder expansion and redacted command execution.",
   "author": "mcpbay",
   "tags": ["env", "config"],
@@ -9,12 +9,12 @@
     "permissions": {
       "allowedPackages": ["npm:zod"],
       "allowedExecutables": ["deno", "node", "npm", "npx", "pnpm", "yarn", "bun", "python", "python3", "py", "curl", "git", "sh", "bash", "pwsh", "powershell", "cmd"],
-      "allowedEnvironments": ["PATH", "Path", "PATHEXT", "SystemRoot", "SYSTEMROOT", "windir", "WINDIR", "SystemDrive", "SYSTEMDRIVE", "COMSPEC", "ComSpec", "TEMP", "TMP", "TMPDIR", "HOME", "USERPROFILE", "HOMEDRIVE", "HOMEPATH", "APPDATA", "LOCALAPPDATA", "PROGRAMDATA", "PROGRAMFILES", "PROGRAMFILES(X86)", "PSModulePath", "OS", "SHELL", "LANG", "LC_ALL", "TERM"],
+      "allowedEnvironments": [],
       "allowedReadDirs": ["."],
       "allowedWriteDirs": ["."],
       "allowNetDomains": []
     },
-    "extraArguments": [],
+    "extraArguments": ["--allow-env=PATH,Path,PATHEXT,SystemRoot,SYSTEMROOT,windir,WINDIR,SystemDrive,SYSTEMDRIVE,COMSPEC,ComSpec,TEMP,TMP,TMPDIR,HOME,USERPROFILE,HOMEDRIVE,HOMEPATH,APPDATA,LOCALAPPDATA,PROGRAMDATA,PROGRAMFILES,PROGRAMFILES(X86),PSModulePath,OS,SHELL,LANG,LC_ALL,TERM"],
     "timeout": 90000
   }
 }
