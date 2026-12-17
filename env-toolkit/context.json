@@ -1,6 +1,6 @@
 {
   "name": "env-toolkit",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Inspect, read, compare, update and safely use .env files without exposing secret values to the session. Strict naming convention: keys containing SECRET are secret (never returned, only used via approved env_run or generated without showing), all other keys are readable. Append-only writes, exact comparisons, placeholder expansion and redacted command execution.",
   "author": "mcpbay",
   "tags": ["env", "config"],

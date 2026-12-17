@@ -1,6 +1,6 @@
 {
   "name": "code-search",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Explore and search project files with compact, bounded output: project overview, file listing with glob filters, regex/literal text search grouped by file with line/column locations and cursor pagination, and line-range file slices. Skips common generated and vendored directories by default.",
   "author": "mcpbay",
   "tags": ["code", "search"],

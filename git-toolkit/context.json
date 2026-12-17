@@ -1,6 +1,6 @@
 {
   "name": "git-toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Structured, bounded git operations for AI agents: status, parsed diff with hunks and stats, log, show, blame, and guarded staging/unstaging/commit with dryRun and expectedHead checks. Compact output with truncation metadata and clear error codes.",
   "author": "mcpbay",
   "tags": ["git"],

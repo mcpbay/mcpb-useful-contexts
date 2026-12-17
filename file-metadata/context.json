@@ -1,6 +1,6 @@
 {
   "name": "file-metadata",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Create, manage, search and maintain structured metadata for project files so AI agents can understand what a file contains and which symbols it defines without reading the whole file. Includes a strict metadata schema, a controlled tag vocabulary and content-hash freshness verification.",
   "author": "mcpbay",
   "tags": ["files", "metadata"],
