@@ -1,0 +1,3 @@
+# JSON Toolkit Context
+
+You can fully administer JSON values and files with nine tools: `json_validate`, `json_keys`, `json_read`, `json_find`, `json_set`, `json_remove`, `json_patch`, `json_format` and `json_convert`. Use them instead of writing ad-hoc scripts. Files and directories matched by `.gitignore` (if present) are ignored: passing them as `file` or `outputPath` fails with `GITIGNORED_PATH`.

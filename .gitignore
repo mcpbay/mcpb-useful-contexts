@@ -1,5 +1,5 @@
 context_modules
-AGENTS.md
+/AGENTS.md
 mcp-config.json
 .env.mcpbay
 opencode.jsonc
